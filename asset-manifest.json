@@ -1,0 +1,30 @@
+{
+  "files": {
+    "main.css": "/static/css/main.beda4d31.css",
+    "main.js": "/static/js/main.aedc5d75.js",
+    "static/media/cv.pdf": "/static/media/cv.1676dcdc83730930d888.pdf",
+    "static/media/mo.png": "/static/media/mo.8d824099d59f7fbb264d.png",
+    "static/media/mme.png": "/static/media/mme.1d1688e03e44c40655a7.png",
+    "static/media/portfolio5.png": "/static/media/portfolio5.a82ae9a163c1ac5e3a07.png",
+    "static/media/portfolio2.jpg": "/static/media/portfolio2.ae187bc4e43ae6dbc263.jpg",
+    "static/media/portfolio6.jpg": "/static/media/portfolio6.72d1107e313049cf15a7.jpg",
+    "static/media/portfolio1.jpg": "/static/media/portfolio1.f5e72352e5aa840702b8.jpg",
+    "static/media/portfolio3.jpg": "/static/media/portfolio3.cbab42559fe73e73906f.jpg",
+    "static/media/portfolio4.jpg": "/static/media/portfolio4.6bf60cbb8fe5f7d7af5d.jpg",
+    "static/media/react.svg": "/static/media/react.773b0515c6eab32646e66c2bbc74f4d3.svg",
+    "static/media/css3.svg": "/static/media/css3.f14b087c30d9f8be331a7191cda9463f.svg",
+    "static/media/nodejs.svg": "/static/media/nodejs.3cab2849d218f35912024b23b1bfd4fa.svg",
+    "static/media/figma.svg": "/static/media/figma.3b61e3aa1eba9db891eccad558020020.svg",
+    "static/media/tailwindcss.svg": "/static/media/tailwindcss.6e8e85fcd63cfd3e6ab686ae1ef6f636.svg",
+    "static/media/expressjs.svg": "/static/media/expressjs.bc249f1ec0472c0ab88e604e2673f94d.svg",
+    "static/media/javascript.svg": "/static/media/javascript.1a987ea389c931b550cb2e56429e9190.svg",
+    "static/media/mongodb.svg": "/static/media/mongodb.d597373bed3a732a566659375425268c.svg",
+    "index.html": "/index.html",
+    "main.beda4d31.css.map": "/static/css/main.beda4d31.css.map",
+    "main.aedc5d75.js.map": "/static/js/main.aedc5d75.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.beda4d31.css",
+    "static/js/main.aedc5d75.js"
+  ]
+}
